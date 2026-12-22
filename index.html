@@ -55,9 +55,15 @@ padding:13px 22px;border-radius:999px;box-shadow:3px 3px 0 var(--shadow);cursor:
 .frame{width:fit-content;margin:0 auto;border:3px solid var(--edge);border-radius:22px;background:var(--board);box-shadow:5px 5px 0 var(--shadow);overflow:hidden}
 .shake{animation:shake .34s}
 @keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(5px)}60%{transform:translateX(-3px)}80%{transform:translateX(2px)}}
-#snakeCanvas{display:block;aspect-ratio:1;height:auto;min-width:220px;
-width:min(calc(100vw - 47px),calc(100vh - 360px),420px);
-width:min(calc(100vw - 47px),calc(100dvh - 360px),420px)}
+#snakeCanvas {
+  display: block;
+  aspect-ratio: 1 / 2;
+  width: min(calc(100vw - 48px), 420px);
+  height: auto;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0 auto;
+}
 
 .zone{display:flex;flex-direction:column;align-items:center;gap:12px;padding-top:4px}
 .zone .btns{display:flex;gap:10px}
